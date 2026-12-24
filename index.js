@@ -1834,6 +1834,11 @@ function connectUI() {
                 }
             }
         }
+        // 장면 이동 키가 화면까지 스크롤하지 않게 함 (창이 열려 있으면 창 스크롤을 위해 그대로 둠)
+        if (["ArrowUp","ArrowDown","ArrowLeft","ArrowRight","PageUp","PageDown","Home","End"].includes(event.key)
+            && !document.querySelector('dialog[open]')) {
+            event.preventDefault()
+        }
         if (event.key == 'h') {
             GS.showHands = !GS.showHands
             updateState()
