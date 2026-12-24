@@ -325,6 +325,8 @@ class UI {
             this.infoThisRoundClose.addEventListener('click', (event) => {
                 this.infoThisRoundModal.close()
             })
+        } else {
+            this.infoThisRoundModal.close()  // 다음 장면으로 넘어가면 결과 창을 닫음
         }
     }
     clearCallBars() {
